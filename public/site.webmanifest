@@ -1,0 +1,21 @@
+{
+  "name": "PERI PERI LONDON",
+  "short_name": "Peri Peri London",
+  "description": "Flame-grilled flavours. Bold spices. An unforgettable experience. The new PERI PERI LONDON website is coming soon.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0908",
+  "theme_color": "#0b0908",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
